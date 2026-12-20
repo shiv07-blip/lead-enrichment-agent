@@ -1,0 +1,174 @@
+{
+  "generated_at_utc": "2026-12-20T07:42:03.141659Z",
+  "total_domains": 3,
+  "succeeded": 3,
+  "partial": 0,
+  "failed": 0,
+  "total_tokens": 25462,
+  "total_estimated_cost_usd": 0.003076,
+  "results": [
+    {
+      "domain": "postman.com",
+      "status": "success",
+      "data": {
+        "company_overview": "Postman builds an API platform that simplifies each step of the API lifecycle and streamlines developer collaboration. The company enables developers and organizations to build, test, mock, monitor, and secure APIs efficiently.",
+        "target_audience_icp": "Software developers, engineering teams, DevOps professionals, and enterprises looking to streamline API development, testing, governance, and AI agent integration.",
+        "contact_points": [
+          "info@postman.com",
+          "info-jp@postman.com"
+        ],
+        "key_leadership": [
+          {
+            "name": "Abhinav Asthana",
+            "role": "CEO and Co-founder",
+            "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+            "source": "website"
+          },
+          {
+            "name": "Ankit Sobti",
+            "role": "Co-founder and CTO",
+            "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+            "source": "website"
+          },
+          {
+            "name": "Abhijit Kane",
+            "role": "Co-founder",
+            "linkedin_url": "https://www.linkedin.com/in/abhijitkane",
+            "source": "website"
+          }
+        ],
+        "data_confidence_score": 0.95
+      },
+      "pages_visited": [
+        "https://www.postman.com/",
+        "https://www.postman.com/company/about-postman/"
+      ],
+      "external_searches_run": [
+        "Postman founders CEO CTO LinkedIn site:linkedin.com/in"
+      ],
+      "cost": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "llm_calls": 4,
+        "prompt_tokens": 5337,
+        "completion_tokens": 532,
+        "total_tokens": 5869,
+        "estimated_cost_usd": 0.000746,
+        "duration_seconds": 20.28
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "domain": "supabase.com",
+      "status": "success",
+      "data": {
+        "company_overview": "Supabase builds an open-source Postgres development platform that provides instant APIs, authentication, edge functions, storage, and vector embeddings. It enables developers to build production-grade applications quickly and scale them to millions of users.",
+        "target_audience_icp": "Software developers, engineers, and technical teams building modern web and mobile applications who need a reliable, scalable Postgres backend with built-in auth and APIs.",
+        "contact_points": [
+          "legal@supabase.com",
+          "privacy@supabase.com",
+          "abuse@supabase.com",
+          "security@supabase.com",
+          "help-events@supabase.com"
+        ],
+        "key_leadership": [
+          {
+            "name": "Paul Copplestone",
+            "role": "CEO and Co-founder",
+            "linkedin_url": "https://www.linkedin.com/in/paulcopplestone",
+            "source": "external_search"
+          },
+          {
+            "name": "Ant Wilson",
+            "role": "CTO and Co-founder",
+            "linkedin_url": "https://www.linkedin.com/in/ant-wilson-46179937",
+            "source": "external_search"
+          },
+          {
+            "name": "Pete Ryan",
+            "role": "Growth",
+            "linkedin_url": "https://www.linkedin.com/in/peteryanprofile",
+            "source": "external_search"
+          },
+          {
+            "name": "Rory Wilding",
+            "role": "CCO / COO",
+            "linkedin_url": "https://www.linkedin.com/in/rory-wilding-00297a45",
+            "source": "external_search"
+          }
+        ],
+        "data_confidence_score": 0.95
+      },
+      "pages_visited": [
+        "https://supabase.com/",
+        "https://supabase.com/company",
+        "https://supabase.com/contact-us"
+      ],
+      "external_searches_run": [
+        "Supabase founders CEO LinkedIn site:linkedin.com/in",
+        "Supabase co-founder CEO LinkedIn"
+      ],
+      "cost": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "llm_calls": 5,
+        "prompt_tokens": 7675,
+        "completion_tokens": 663,
+        "total_tokens": 8338,
+        "estimated_cost_usd": 0.001033,
+        "duration_seconds": 53.38
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "domain": "vapi.ai",
+      "status": "success",
+      "data": {
+        "company_overview": "Vapi builds a developer-focused platform that enables users to create, test, and deploy advanced conversational voice AI agents at scale. The company provides unified orchestration, real-time infrastructure, and enterprise-grade tools to handle millions of voice calls.",
+        "target_audience_icp": "Software developers, engineering teams, and enterprise businesses seeking to build, scale, and integrate custom conversational voice AI agents into their customer support or operations.",
+        "contact_points": [
+          "support@vapi.ai"
+        ],
+        "key_leadership": [
+          {
+            "name": "Jordan Dearsley",
+            "role": "Founder, CEO",
+            "linkedin_url": "https://www.linkedin.com/in/jordandearsley",
+            "source": "external_search"
+          },
+          {
+            "name": "Nikhil Gupta",
+            "role": "Co-Founder",
+            "linkedin_url": "https://www.linkedin.com/in/nikhilro",
+            "source": "external_search"
+          }
+        ],
+        "data_confidence_score": 0.95
+      },
+      "pages_visited": [
+        "https://vapi.ai/",
+        "https://vapi.ai/pricing",
+        "https://vapi.ai/sales",
+        "https://docs.vapi.ai/support"
+      ],
+      "external_searches_run": [
+        "Vapi founders CEO LinkedIn site:linkedin.com/in",
+        "Vapi co-founder CEO LinkedIn"
+      ],
+      "cost": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "llm_calls": 6,
+        "prompt_tokens": 10684,
+        "completion_tokens": 571,
+        "total_tokens": 11255,
+        "estimated_cost_usd": 0.001297,
+        "duration_seconds": 42.44
+      },
+      "warnings": [],
+      "error": null
+    }
+  ]
+}

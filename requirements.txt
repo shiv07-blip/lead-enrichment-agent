@@ -1,0 +1,11 @@
+anthropic>=0.40.0
+beautifulsoup4>=4.12.3
+ddgs>=7.0.0
+google-genai>=1.0.0
+httpx>=0.27.0
+langgraph>=0.2.50
+lxml>=5.2.0
+openai>=1.55.0
+playwright>=1.48.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
