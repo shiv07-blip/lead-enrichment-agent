@@ -149,11 +149,11 @@ Results included in `output.json` and `output.csv` (run with `gemini-3.5-flash-l
 
 | Domain | Status | Confidence | Pages Visited | Contact Emails | Leadership Found | Tokens | Est. Cost (USD) |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `postman.com` | success | 0.95 | 2 | 2 | 3 (all with LinkedIn) | 5,869 | $0.00075 |
-| `supabase.com` | success | 0.95 | 3 | 5 | 4 (all with LinkedIn) | 8,338 | $0.00103 |
-| `vapi.ai` | success | 0.95 | 4 | 1 | 2 (all with LinkedIn) | 11,255 | $0.00130 |
+| `postman.com` | success | 0.85 | 2 | 2 | 3 (LinkedIn not verified on-site) | 7,407 | $0.00089 |
+| `supabase.com` | success | 0.95 | 3 | 5 | 4 (all with LinkedIn) | 8,385 | $0.00104 |
+| `vapi.ai` | success | 0.85 | 4 | 0 | 2 (all with LinkedIn) | 10,537 | $0.00122 |
 
-Total: 25,462 tokens, estimated cost **$0.00308**.
+Total: 26,329 tokens, estimated cost **$0.00315**.
 
 ## Quality Checks & Tests
 
